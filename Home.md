@@ -3,7 +3,8 @@ Alternative data has become increasingly insightful and useful in recent years. 
 
 The data will mostly be from the web or crowdsourced. Suggestions are appreciated. Some examples of data that will be posted here are: lists of the address of a restaurant, historic app download data, bestselling item data, data from SEC and other government filings, etc.
 
-
+# Other Sources
+* https://github.com/awesomedata/awesome-public-datasets
 
 # Disclaimer
 
